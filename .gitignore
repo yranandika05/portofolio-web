@@ -1,0 +1,51 @@
+# Root repo ignore (frontend + backend)
+
+# Node / React
+node_modules/
+yarn-error.log
+yarn-debug.log*
+.pnp.cjs
+.pnp.loader.mjs
+.cache/
+.next/
+dist/
+build/
+coverage/
+.DS_Store
+.eslintcache
+
+# Env & local
+.env
+.env.*
+/backend/.env
+/frontend/.env
+!.env.example
+*.local
+*.log
+
+# Frontend build artifacts
+frontend/build/
+frontend/.turbo/
+frontend/.parcel-cache/
+frontend/.vercel/
+frontend/.cache/
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# OS/editor
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Misc
+*.DS_Store
+backend/.benchmarks/
+logs/
